@@ -4,6 +4,8 @@ For this lesson we had to do to main tasks.
 1. Add a calendar and display selected dates.
 2. Generate a signed APK.
 
+[Source Code](https://github.com/ocampossoto/CS490-MobileLesson7)
+
 ## Part 1
 For part one I just took one of the examples from the source code given to us. I removed the button and added the calendar view to the main activity and a text view to display the date. Next I added the listener for the user to select the date and display it in the text view. Since the listener gave me the month, date, and year all I had to do was format them in the proper order. 
 Here are some screenshots of the results: 
